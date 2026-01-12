@@ -32,7 +32,7 @@
     "@types/bytes": "^3.1.4",
     "bytes": "^3.1.2",
     "find-process": "^1.4.4",
-    "fkill": "^9.0.0",
+    "fkill": "^10.0.1",
     "get-port": "^7.1.0",
     "got": "^14.4.1",
     "mkdirp": "^3.0.1",
